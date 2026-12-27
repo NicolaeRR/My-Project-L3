@@ -3,53 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Gusturi Alese - rețete culinare pentru toate gusturile.">
-  <title>Gusturi-Alese</title>
+  <meta name="description"
+        content="Gusturi Alese - rețete culinare pentru toate gusturile.">
+  <title>Rețeta Ta</title>
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+
 <header class="header">
   <div class="container header-content">
     <h1>🍽️ Gusturi Alese</h1>
+
     <nav>
       <ul>
         <li><a href="#home">Acasă</a></li>
         <li><a href="#recipes">Rețete</a></li>
         <li><a href="#categories">Categorii</a></li>
         <li><a href="#about">Despre noi</a></li>
+        <li>
+          <button id="seasonButton" class="season-button" type="button">
+            🎨 Fon
+          </button>
+        </li>
       </ul>
     </nav>
   </div>
 </header>
 
 <main>
+
+  <!-- SECȚIUNEA ACASĂ -->
   <section id="home" class="hero">
     <div class="hero-content">
       <span class="subtitle">Bucură-te de fiecare gust!</span>
       <h2>Descoperă plăcerea de a găti</h2>
-      <p>Rețete delicioase, ingrediente simple și inspirație pentru fiecare masă. Descoperă preparate pentru toate gusturile!</p>
+      <p>
+        Rețete delicioase, ingrediente simple și inspirație
+        pentru fiecare masă. Descoperă preparate pentru toate gusturile!
+      </p>
       <a href="#recipes" class="btn">Descoperă rețetele</a>
     </div>
   </section>
 
+  <!-- CATEGORII CULINARE -->
   <section id="categories" class="section container">
     <h2>Categorii culinare</h2>
-    <p class="section-description">Alege categoria preferată și descoperă rețete noi.</p>
+    <p class="section-description">
+      Alege categoria preferată și descoperă rețete noi.
+    </p>
+
     <div class="categories">
-      <a href="#recipes" class="category-card" data-category-link="mic-dejun">🍳 Mic dejun</a>
-      <a href="#recipes" class="category-card" data-category-link="pranz">🍝 Prânz</a>
-      <a href="#recipes" class="category-card" data-category-link="desert">🍰 Deserturi</a>
-      <a href="#recipes" class="category-card" data-category-link="cina">🥗 Cină</a>
+      <a href="#recipes" class="category-card"
+         data-category-link="mic-dejun">🍳 Mic dejun</a>
+
+      <a href="#recipes" class="category-card"
+         data-category-link="pranz">🍝 Prânz</a>
+
+      <a href="#recipes" class="category-card"
+         data-category-link="desert">🍰 Deserturi</a>
+
+      <a href="#recipes" class="category-card"
+         data-category-link="cina">🥗 Cină</a>
     </div>
   </section>
 
+  <!-- SECȚIUNEA REȚETE -->
   <section id="recipes" class="section recipes-section">
     <div class="container">
       <h2>Rețetele noastre</h2>
-      <p class="section-description">Inspiră-te din preparatele noastre și încearcă ceva nou în fiecare zi!</p>
+
+      <p class="section-description">
+        Inspiră-te din preparatele noastre și încearcă
+        ceva nou în fiecare zi!
+      </p>
+
+      <!-- CĂUTARE ȘI FILTRARE -->
       <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Caută o rețetă..." aria-label="Caută o rețetă">
-        <select id="categoryFilter" aria-label="Filtrează după categorie">
+        <input type="text"
+               id="searchInput"
+               placeholder="Caută o rețetă..."
+               aria-label="Caută o rețetă">
+
+        <select id="categoryFilter"
+                aria-label="Filtrează după categorie">
           <option value="toate">Toate categoriile</option>
           <option value="mic-dejun">Mic dejun</option>
           <option value="pranz">Prânz</option>
@@ -59,91 +96,349 @@
       </div>
 
       <div class="recipe-grid" id="recipeGrid">
+
+        <!-- REȚETA 1: PASTE -->
         <article class="recipe-card" data-category="pranz">
-          <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800" alt="Paste cu roșii și busuioc">
+          <img
+            src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800"
+            alt="Paste cu roșii și busuioc">
+
+          <a class="youtube-link"
+             href="https://www.youtube.com/watch?v=eMPg3oiw9Ng"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Caută rețeta video de paste pe YouTube"
+             title="Vezi rețeta video pe YouTube">
+            <svg viewBox="0 0 24 24" width="24" height="24"
+                 aria-hidden="true">
+              <path fill="currentColor" d="M8 5v14l11-7z"/>
+            </svg>
+          </a>
+
           <div class="recipe-content">
-            <span class="tag">Prânz</span><h3>Paste cu roșii și busuioc</h3>
-            <p>Un preparat italian delicios, cu roșii proaspete, busuioc și parmezan.</p>
-            <p class="time">⏱️ 25 minute</p><h4>Ingrediente:</h4>
-            <ul><li>250 g paste</li><li>200 g roșii</li><li>Busuioc proaspăt</li><li>Parmezan</li><li>Ulei de măsline</li></ul>
+            <span class="tag">Prânz</span>
+            <h3>Paste cu roșii și busuioc</h3>
+            <p>
+              Un preparat italian delicios, cu roșii proaspete,
+              busuioc și parmezan.
+            </p>
+            <p class="time">⏱️ 25 minute</p>
+            <h4>Ingrediente:</h4>
+            <ul>
+              <li>250 g paste</li>
+              <li>200 g roșii</li>
+              <li>Busuioc proaspăt</li>
+              <li>Parmezan</li>
+              <li>Ulei de măsline</li>
+            </ul>
           </div>
         </article>
 
+        <!-- REȚETA 2: CLĂTITE -->
         <article class="recipe-card" data-category="mic-dejun">
-          <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=800" alt="Clătite cu fructe">
+          <img
+            src="https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=800"
+            alt="Clătite cu fructe">
+
+          <a class="youtube-link"
+             href="https://www.youtube.com/watch?v=kzWszn981BA"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Caută rețeta video de clătite cu fructe pe YouTube"
+             title="Vezi rețeta video pe YouTube">
+            <svg viewBox="0 0 24 24" width="24" height="24"
+                 aria-hidden="true">
+              <path fill="currentColor" d="M8 5v14l11-7z"/>
+            </svg>
+          </a>
+
           <div class="recipe-content">
-            <span class="tag">Mic dejun</span><h3>Clătite cu fructe</h3>
-            <p>Clătite pufoase servite cu fructe proaspete și miere.</p>
-            <p class="time">⏱️ 20 minute</p><h4>Ingrediente:</h4>
-            <ul><li>2 ouă</li><li>200 ml lapte</li><li>150 g făină</li><li>Fructe proaspete</li><li>Miere</li></ul>
+            <span class="tag">Mic dejun</span>
+            <h3>Clătite cu fructe</h3>
+            <p>
+              Clătite pufoase servite cu fructe proaspete și miere.
+            </p>
+            <p class="time">⏱️ 20 minute</p>
+            <h4>Ingrediente:</h4>
+            <ul>
+              <li>2 ouă</li>
+              <li>50 g zahăr</li>
+              <li>50 g unt</li>
+              <li>250 ml lapte</li>
+              <li>200 g făină</li>
+              <li>15 g praf de copt</li>
+              <li>Fructe proaspete</li>
+              <li>Miere sau Sirop de Arțar</li>
+            </ul>
           </div>
         </article>
 
+        <!-- REȚETA 3: TORT -->
         <article class="recipe-card" data-category="desert">
-          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800" alt="Tort de ciocolată">
+          <img
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800"
+            alt="Tort de ciocolată">
+
+          <a class="youtube-link"
+             href="https://www.youtube.com/results?search_query=tort+de+ciocolata+reteta+pas+cu+pas"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Caută rețeta video de tort de ciocolată pe YouTube"
+             title="Vezi rețeta video pe YouTube">
+            <svg viewBox="0 0 24 24" width="24" height="24"
+                 aria-hidden="true">
+              <path fill="currentColor" d="M8 5v14l11-7z"/>
+            </svg>
+          </a>
+
           <div class="recipe-content">
-            <span class="tag">Desert</span><h3>Tort de ciocolată</h3>
-            <p>Un desert cremos și aromat, ideal pentru iubitorii de ciocolată.</p>
-            <p class="time">⏱️ 50 minute</p><h4>Ingrediente:</h4>
-            <ul><li>200 g ciocolată</li><li>150 g unt</li><li>3 ouă</li><li>150 g zahăr</li><li>100 g făină</li></ul>
+            <span class="tag">Desert</span>
+            <h3>Tort de ciocolată</h3>
+            <p>
+              Un desert cremos și aromat, ideal pentru iubitorii
+              de ciocolată.
+            </p>
+            <p class="time">⏱️ 50 minute</p>
+            <h4>Ingrediente:</h4>
+            <ul>
+              <li>200 g ciocolată</li>
+              <li>150 g unt</li>
+              <li>3 ouă</li>
+              <li>150 g zahăr</li>
+              <li>100 g făină</li>
+            </ul>
           </div>
         </article>
 
+        <!-- REȚETA 4: Pilaf cu carne -->
         <article class="recipe-card" data-category="cina">
-          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800" alt="Salată mediteraneană">
+          <img
+            src="c:\Users\Nicolae\Downloads\eugene-krasnaok-K7qy_rLX6_I-unsplash.jpg"
+            alt="Pilaf cu carne">
+
+          <a class="youtube-link"
+             href="https://www.youtube.com/watch?v=WVDdPxwdmeo"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Caută rețeta video de salată mediteraneană pe YouTube"
+             title="Vezi rețeta video pe YouTube">
+            <svg viewBox="0 0 24 24" width="24" height="24"
+                 aria-hidden="true">
+              <path fill="currentColor" d="M8 5v14l11-7z"/>
+            </svg>
+          </a>
+
           <div class="recipe-content">
-            <span class="tag">Cină</span><h3>Salată mediteraneană</h3>
-            <p>O salată sănătoasă cu legume proaspete, brânză feta și măsline.</p>
-            <p class="time">⏱️ 15 minute</p><h4>Ingrediente:</h4>
-            <ul><li>Roșii</li><li>Castraveți</li><li>Brânză feta</li><li>Măsline</li><li>Ulei de măsline</li></ul>
+            <span class="tag">Cină</span>
+            <h3>Pilaf cu carne</h3>
+            <p>
+              O cină bună și sățioasă, cu o combinație de orez, legume și carne.
+            </p>
+            <p class="time">⏱️ 50 minute</p>
+            <h4>Ingrediente:</h4>
+            <ul>
+              <li>50 ml Ulei</li>
+              <li>300 de g Carne de Porc</li>
+              <li>2 Cepe</li>
+              <li>2 Morcovi</li>
+              <li>2 buc Frunze de Dafin</li>
+              <li>1 linguriță Piper</li>
+              <li>1 linguriță Sare</li>
+              <li>O căpățînă de Usturoi</li>
+              <li>200 g Orez</li>
+            </ul>
           </div>
         </article>
 
+        <!-- REȚETA 5: Supă cu mazăre-->
         <article class="recipe-card" data-category="pranz">
-          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800" alt="Supă de legume">
+          <img
+            src="https://media.istockphoto.com/id/472012077/photo/split-pea-soup.jpg?s=2048x2048&w=is&k=20&c=EizTsFiyL0cbayZUsar3b5NC_b9EvLFdfP8NjM22psg="
+            alt="Supă cu mazăre">
+
+          <a class="youtube-link"
+             href="https://www.youtube.com/watch?v=F8B5GJNdpjM"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Caută rețeta video de supă de legume pe YouTube"
+             title="Vezi rețeta video pe YouTube">
+            <svg viewBox="0 0 24 24" width="24" height="24"
+                 aria-hidden="true">
+              <path fill="currentColor" d="M8 5v14l11-7z"/>
+            </svg>
+          </a>
+
           <div class="recipe-content">
-            <span class="tag">Prânz</span><h3>Supă de legume</h3>
-            <p>O supă gustoasă și hrănitoare, perfectă pentru un prânz echilibrat.</p>
-            <p class="time">⏱️ 40 minute</p><h4>Ingrediente:</h4>
-            <ul><li>2 morcovi</li><li>2 cartofi</li><li>1 ceapă</li><li>Ardei gras</li><li>Pătrunjel</li></ul>
+            <span class="tag">Prânz</span>
+            <h3>Supă cu mazăre</h3>
+            <p>
+              O supă gustoasă și hrănitoare, perfectă
+              pentru un prânz echilibrat.
+            </p>
+            <p class="time">⏱️ 1 oră, 20 minute</p>
+            <h4>Ingrediente:</h4>
+            <ul>
+              <li>200 g Mazăre</li>
+              <li>2 cartofi</li>
+              <li>2 litri Apă</li>
+              <li>1 linguriță Bicarbonat de Sodiu</li>
+              <li>4-5 Cartofi</li>
+              <li>1 Ceapă</li>
+              <li>1 Morcov</li>
+              <li>200 g Cabanos </li>
+              <li>4 buc căței de Usturoi</li>
+              <li>1 Frunză de Dafin</li>
+              <li>1/2 linguriță Sare</li>
+            </ul>
           </div>
         </article>
 
+        <!-- REȚETA 6: Lapte cu Hrisca -->
         <article class="recipe-card" data-category="mic-dejun">
-          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800" alt="Bol cu fructe și iaurt">
+          <img
+            src="c:\Users\Nicolae\Downloads\image_946c299b.jpg"
+            alt="Lapte cu Hrisca">
+
+          <a class="youtube-link"
+             href="https://www.youtube.com/watch?v=vGZuNyphlVE"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Caută rețeta video de lapte cu hrișcă pe YouTube"
+             title="Vezi rețeta video pe YouTube">
+            <svg viewBox="0 0 24 24" width="24" height="24"
+                 aria-hidden="true">
+              <path fill="currentColor" d="M8 5v14l11-7z"/>
+            </svg>
+          </a>
+
           <div class="recipe-content">
-            <span class="tag">Mic dejun</span><h3>Bol cu fructe și iaurt</h3>
-            <p>Un mic dejun rapid și sănătos, bogat în vitamine și energie.</p>
-            <p class="time">⏱️ 10 minute</p><h4>Ingrediente:</h4>
-            <ul><li>200 g iaurt</li><li>Banane</li><li>Căpșuni</li><li>Fulgi de ovăz</li><li>Miere</li></ul>
+            <span class="tag">Mic dejun</span>
+            <h3>Lapte cu Hrisca</h3>
+            <p>
+              Un mic dejun rapid și sănătos, bogat
+              în vitamine și energie.
+            </p>
+            <p class="time">⏱️ 20 minute</p>
+            <h4>Ingrediente:</h4>
+            <ul>
+              <li>1 cană Hrișcă</li>
+              <li>3/4 linguriță de sare</li>
+              <li>1 linguriță de ulei</li>
+              <li>Fulgi de ovăz</li>
+              <li>50 g unt</li>
+              <li>2 căni de lapte</li>
+            </ul>
           </div>
         </article>
+
       </div>
-      <p id="noResults" hidden>Nu am găsit rețete pentru căutarea ta.</p>
+
+      <p id="noResults" hidden>
+        Nu am găsit rețete pentru căutarea ta.
+      </p>
     </div>
   </section>
 
+  <!-- SURSE DE INSPIRAȚIE -->
+  <section id="surse-retete" class="section container">
+    <h2>Alte surse de inspirație culinară</h2>
+    <p class="section-description">
+      Descoperă și alte site-uri cu rețete delicioase!
+    </p>
+
+    <table class="recipe-links">
+      <thead>
+        <tr>
+          <th>Nr.</th>
+          <th>Numele site-ului</th>
+          <th>Descriere</th>
+          <th>Accesează</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>LaLena</td>
+          <td>Rețete culinare variate și inspirație pentru gătit.</td>
+          <td>
+            <a href="https://www.lalena.ro/"
+               target="_blank" rel="noopener noreferrer">
+              Vizitează site-ul
+            </a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Savori Urbane</td>
+          <td>Rețete tradiționale și moderne.</td>
+          <td>
+            <a href="https://savoriurbane.com/"
+               target="_blank" rel="noopener noreferrer">
+              Vizitează site-ul
+            </a>
+          </td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>JamilaCuisine</td>
+          <td>Rețete explicate pas cu pas, cu fotografii și videoclipuri.</td>
+          <td>
+            <a href="https://jamilacuisine.ro/"
+               target="_blank" rel="noopener noreferrer">
+              Vizitează site-ul
+            </a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- DESPRE NOI -->
   <section id="about" class="section container about-section">
     <h2>Despre Gusturi Alese</h2>
-    <p>Gusturi Alese este un website  elaborat in calitate de proiect la Disciplina Informatica Aplicata.</p>
-    <p>Aici găsești idei pentru micul dejun, prânz, cină și deserturi. Fiecare rețetă conține o descriere, ingredientele necesare și timpul aproximativ de preparare.</p>
-    <p>Scopul nostru este să aducem inspirație în bucătăria fiecăruia și să transformăm gătitul într-o experiență plăcută.</p>
+    <p>
+      Gusturi Alese este un website elaborat în calitate
+      de proiect la disciplina Informatică Aplicată.
+    </p>
+    <p>
+      Aici găsești idei pentru micul dejun, prânz, cină
+      și deserturi. Fiecare rețetă conține o descriere,
+      ingredientele necesare și timpul aproximativ de preparare.
+    </p>
+    <p>
+      Scopul nostru este să aducem inspirație în bucătăria
+      fiecăruia și să transformăm gătitul într-o experiență plăcută.
+    </p>
   </section>
+
 </main>
 
+<!-- FOOTER -->
 <footer class="footer">
   <div class="footer-content">
     <h2>Gusturi Alese</h2>
     <p>Gătește cu pasiune. Bucură-te de fiecare gust!</p>
+
     <div class="footer-logo">
       <p>Emblema ANPC:</p>
-      <img src="imagini/emblema-anpc.png" alt="Emblema ANPC">
+      <img src="imagini/emblema-anpc.png"
+           alt="Emblema ANPC">
     </div>
-    <p class="copyright">© 2026 Gusturi Alese. Toate drepturile rezervate.</p>
-    <p class="disclaimer">Proiect independent, fără afiliere oficială cu ANPC.</p>
+
+    <p class="copyright">
+      © 2026 Gusturi Alese. Toate drepturile rezervate.
+    </p>
+
+    <p class="disclaimer">
+      Proiect independent, fără afiliere oficială cu ANPC.
+    </p>
   </div>
 </footer>
 
 <script src="script.js"></script>
+
 </body>
 </html>
