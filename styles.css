@@ -66,3 +66,508 @@ nav a:hover { color: #ffbd72; }
   .search-box input, .search-box select { width: 100%; }
 }
 @media (max-width: 380px) { .categories { grid-template-columns: 1fr; } .header h1 { font-size: 23px; } }
+
+
+/* Tabel cu linkuri - design teracota */
+.recipe-links {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  background: #fff4e8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(164, 91, 43, 0.15);
+}
+
+.recipe-links th {
+  background: #a45b2b;
+  color: white;
+  padding: 17px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.recipe-links td {
+  padding: 16px;
+  text-align: center;
+  border: 1px solid #e8cbb1;
+  color: #49372c;
+}
+
+.recipe-links tr:nth-child(even) {
+  background: #f9e3cb;
+}
+
+.recipe-links tr:hover {
+  background: #f2d1b3;
+  transition: 0.3s;
+}
+
+.recipe-links a {
+  display: inline-block;
+  background: #d77b35;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.recipe-links a:hover {
+  background: #92451f;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .recipe-links {
+    font-size: 12px;
+  }
+
+  .recipe-links th,
+  .recipe-links td {
+    padding: 9px 5px;
+  }
+
+  .recipe-links a {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+}
+
+
+/* =================================
+   TEME SEZONIERE - GUSTURI ALESE
+   ================================= */
+
+/* PRIMĂVARĂ */
+body[data-season="primavara"] {
+  --page-bg:
+    radial-gradient(ellipse at 10% 15%, #c9efcf, transparent 40%),
+    radial-gradient(ellipse at 90% 60%, #f8d9e8, transparent 40%),
+    linear-gradient(135deg, #f5fff3, #e1f3e5);
+
+  --header-bg: #39744c;
+  --accent: #65a878;
+  --heading: #39744c;
+  --card-bg: #f7fff5;
+  --section-bg: rgba(222, 243, 224, 0.8);
+  --footer-bg: linear-gradient(135deg, #244c34, #477b53);
+  --symbol: "🌸  🌿  🌷";
+}
+
+/* VARĂ */
+body[data-season="vara"] {
+  --page-bg:
+    radial-gradient(circle at 85% 15%, #fff0a8, transparent 35%),
+    radial-gradient(ellipse at 10% 70%, #bdece5, transparent 40%),
+    linear-gradient(135deg, #fffdf0, #d9f4f0);
+
+  --header-bg: #287b80;
+  --accent: #e5a82f;
+  --heading: #277b7b;
+  --card-bg: #fffef5;
+  --section-bg: rgba(220, 245, 239, 0.8);
+  --footer-bg: linear-gradient(135deg, #20535b, #348b88);
+  --symbol: "☀️  🌻  🍋";
+}
+
+/* TOAMNĂ */
+body[data-season="toamna"] {
+  --page-bg:
+    radial-gradient(ellipse at 10% 20%, #f8d2a7, transparent 40%),
+    radial-gradient(ellipse at 90% 60%, #e8b88c, transparent 40%),
+    linear-gradient(135deg, #fff4e5, #eecba8);
+
+  --header-bg: #70452c;
+  --accent: #d77b35;
+  --heading: #8c4c28;
+  --card-bg: #fff9ef;
+  --section-bg: rgba(247, 225, 199, 0.8);
+  --footer-bg: linear-gradient(135deg, #39251b, #805036);
+  --symbol: "🍂  🍁  🌰";
+}
+
+/* IARNĂ */
+body[data-season="iarna"] {
+  --page-bg:
+    radial-gradient(ellipse at 10% 20%, #d2eaff, transparent 40%),
+    radial-gradient(ellipse at 90% 60%, #e2f4ff, transparent 40%),
+    linear-gradient(135deg, #f8fcff, #d7e9f8);
+
+  --header-bg: #304e70;
+  --accent: #548bb8;
+  --heading: #416d91;
+  --card-bg: #f8fcff;
+  --section-bg: rgba(220, 237, 250, 0.8);
+  --footer-bg: linear-gradient(135deg, #263d55, #466987);
+  --symbol: "❄️  ⛄  🌨️";
+}
+
+
+/* APLICAREA TEMELOR PE SITE */
+
+body[data-season] {
+  background: var(--page-bg);
+  background-attachment: fixed;
+  transition: background 0.5s ease;
+}
+
+body[data-season] .header {
+  background: var(--header-bg);
+}
+
+body[data-season] .header h1,
+body[data-season] .footer h2 {
+  color: #fff0cc;
+}
+
+body[data-season] .section h2,
+body[data-season] .recipe-content h3 {
+  color: var(--heading);
+}
+
+body[data-season] .recipes-section {
+  background: var(--section-bg);
+}
+
+body[data-season] .category-card,
+body[data-season] .recipe-card {
+  background: var(--card-bg);
+}
+
+body[data-season] .btn,
+body[data-season] .season-button,
+body[data-season] .recipe-links a {
+  background: var(--accent);
+}
+
+body[data-season] .category-card:hover {
+  background: var(--accent);
+  color: white;
+}
+
+body[data-season] .tag {
+  background: var(--section-bg);
+  color: var(--heading);
+}
+
+body[data-season] .footer {
+  background: var(--footer-bg);
+}
+
+body[data-season] .recipe-links {
+  background: var(--card-bg);
+}
+
+body[data-season] .recipe-links th {
+  background: var(--header-bg);
+}
+
+body[data-season] .recipe-links tr:nth-child(even) {
+  background: var(--section-bg);
+}
+
+body[data-season] .recipe-links td {
+  border-color: var(--accent);
+}
+
+
+/* ELEMENTE DECORATIVE ÎN HERO */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+body[data-season] .hero {
+  background-image:
+    linear-gradient(rgba(25, 45, 35, 0.50),
+                    rgba(25, 45, 35, 0.50));
+}
+
+body[data-season="primavara"] .hero {
+  background-image: linear-gradient(120deg, #75a982, #d9a8c1);
+}
+
+body[data-season="vara"] .hero {
+  background-image: linear-gradient(120deg, #e8bb53, #55aaa8);
+}
+
+body[data-season="toamna"] .hero {
+  background-image: linear-gradient(120deg, #a65c31, #dba36a);
+}
+
+body[data-season="iarna"] .hero {
+  background-image: linear-gradient(120deg, #476d96, #a8cce8);
+}
+
+/* Simboluri decorative specifice anotimpului */
+
+body[data-season] .hero::after {
+  content: var(--symbol);
+  position: absolute;
+  right: 4%;
+  bottom: 8%;
+  font-size: clamp(35px, 7vw, 75px);
+  opacity: 0.85;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+body[data-season] .hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* TRANZIȚII */
+
+body[data-season] .recipe-card,
+body[data-season] .category-card {
+  transition: background 0.4s, transform 0.3s;
+}
+
+@media (max-width: 600px) {
+  body[data-season] .hero::after {
+    font-size: 35px;
+    right: 2%;
+  }
+}
+.season-button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #faf8f8;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* Navigare RGB dinamică */
+.header nav ul li a {
+    position: relative;
+    display: inline-block;
+    padding: 10px 16px;
+    text-decoration: none;
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+/* Efect la trecerea mouse-ului */
+.header nav ul li a:hover {
+    color: #fff;
+    border-color: rgb(0, 255, 255);
+    box-shadow: 0 0 8px rgb(0, 255, 255),
+                0 0 18px rgb(0, 255, 255);
+}
+
+/* Elementul selectat */
+.header nav ul li a.active {
+    border: 2px solid transparent;
+    animation: rgbBorder 3s linear infinite;
+    background:
+        linear-gradient(#222, #222) padding-box,
+        linear-gradient(90deg, red, magenta, blue, cyan, lime, yellow, red) border-box;
+    background-size: 100% 100%, 300% 300%;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+/* Animația RGB */
+@keyframes rgbBorder {
+    0% {
+        background-position: 0 0, 0% 50%;
+    }
+    100% {
+        background-position: 0 0, 300% 50%;
+    }
+}
+
+/* Efect RGB pentru bara de căutare */
+#searchInput,
+#categoryFilter {
+    border: 2px solid transparent;
+    border-radius: 30px;
+
+    background:
+        linear-gradient(#ffffff, #ffffff) padding-box,
+        linear-gradient(
+            90deg,
+            red,
+            magenta,
+            blue,
+            cyan,
+            lime,
+            yellow,
+            red
+        ) border-box;
+
+    background-size: 100% 100%, 300% 300%;
+
+    animation: rgbSearch 4s linear infinite;
+
+    transition: box-shadow 0.3s ease,
+                transform 0.3s ease;
+}
+
+/* Animația culorilor */
+@keyframes rgbSearch {
+    0% {
+        background-position: 0 0, 0% 50%;
+    }
+
+    100% {
+        background-position: 0 0, 300% 50%;
+    }
+}
+
+/* Efect când apeși pe căsuțe */
+#searchInput:focus,
+#categoryFilter:focus {
+    outline: none;
+
+    box-shadow:
+        0 0 8px cyan,
+        0 0 15px magenta,
+        0 0 22px blue;
+
+    transform: scale(1.02);
+}
+
+/* Efect la trecerea mouse-ului */
+#searchInput:hover,
+#categoryFilter:hover {
+    box-shadow: 0 0 12px rgba(0, 200, 255, 0.5);
+}
+
+/* Butonul Fon */
+.season-button {
+    padding: 10px 18px;
+    border: 2px solid #d6a77a;
+    border-radius: 25px;
+    background: transparent;
+    color: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.season-button:hover {
+    background: #d6a77a;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Teme pentru site */
+body.theme-dark {
+    background: #222222;
+    color: #ffffff;
+}
+
+body.theme-pink {
+    background: #ffe4ec;
+    color: #653447;
+}
+
+body.theme-green {
+    background: #e2f3df;
+    color: #254b2b;
+}
+
+/* Adaptarea cardurilor */
+body.theme-dark .recipe-card,
+body.theme-dark .section,
+body.theme-dark .recipes-section {
+    background-color: #303030;
+    color: white;
+}
+
+body.theme-pink .recipe-card {
+    background-color: #fff0f4;
+}
+
+body.theme-green .recipe-card {
+    background-color: #f0faed;
+}
+
+/* Primavara */
+body[data-season="primavara"] {
+    background-color: #e8f5e9;
+}
+
+/* Vara */
+body[data-season="vara"] {
+    background-color: #fff3cd;
+}
+
+/* Toamna */
+body[data-season="toamna"] {
+    background-color: #fbe4d5;
+}
+
+/* Iarna */
+body[data-season="iarna"] {
+    background-color: #e3f2fd;
+}
+
+/* Tranzitie intre anotimpuri */
+body {
+    transition: background-color 0.6s ease;
+}
+/* Poziționarea pictogramei YouTube */
+.recipe-card {
+  position: relative;
+}
+
+/* Pictograma YouTube */
+.youtube-link {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 5;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 34px;
+
+  background: #ff0000;
+  color: white;
+  border-radius: 9px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.35);
+  transition: transform 0.3s ease,
+              background 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+/* Efect la trecerea mouse-ului */
+.youtube-link:hover {
+  background: #cc0000;
+  transform: scale(1.15);
+  box-shadow: 0 0 15px rgba(255,0,0,0.7);
+}
+
+.youtube-link:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+.youtube-link svg {
+  width: 23px;
+  height: 23px;
+}
+
+
+
+
+
+
+
+
